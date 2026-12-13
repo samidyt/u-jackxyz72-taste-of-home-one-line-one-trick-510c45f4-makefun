@@ -7,11 +7,13 @@ makes it taste like home, to /output/entry.txt.
 
 import os
 
-# Pass 1 (draft): roast chicken, butter-rubbed skin, the ten-minute rest.
+# Pass 2 (sharpened): lead with the sensory image (crackling skin, butter
+# pooling in the pan) instead of the instruction, and land the joke with a
+# second beat — the chicken never leaves the table.
 LINE = (
-    "Roast chicken: rub the skin with butter and salt, roast it hot till it "
-    "crackles, then rest it ten minutes under foil \u2014 Grandma said a "
-    "chicken that rests tastes like it stayed for dinner."
+    "Roast chicken, skin crackling and butter pooling in the pan: rest it ten "
+    "minutes under foil \u2014 Grandma said a chicken that rests tastes like "
+    "it stayed for dinner, and mine never leaves the table."
 )
 
 
